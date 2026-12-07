@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.63.1",
+      "date": "2026-12-07",
+      "items": [
+        {
+          "title": {
+            "hu": "A gyorsindítás és a lerohanás már nem számít 7-6-nak",
+            "en": "Fast breaks and second waves no longer count as 7-6",
+            "de": "Gegenstöße und die zweite Welle zählen nicht mehr als 7-6",
+            "es": "Los contraataques y la segunda oleada ya no cuentan como 7-6"
+          },
+          "text": {
+            "hu": "Ha a 7-6 alapbeállítás (📌) be van kapcsolva, a kapus nélkül támadó csapat gyorsindítása és lerohanása mostantól 6-6-ként kerül rögzítésre, hiszen ilyenkor a kapus még a kapuban van.",
+            "en": "With the default 7-6 setting (📌) on, a fast break or second wave by the team that attacks without its goalkeeper is now recorded as 6-6, since the goalkeeper is still in goal at that moment.",
+            "de": "Ist die Standardeinstellung 7-6 (📌) aktiv, werden Gegenstöße und die zweite Welle der Mannschaft, die ohne Torhüter angreift, jetzt als 6-6 erfasst – der Torhüter steht in diesem Moment noch im Tor.",
+            "es": "Con el ajuste predeterminado 7-6 (📌) activado, el contraataque y la segunda oleada del equipo que ataca sin portero se registran ahora como 6-6, ya que en ese momento el portero sigue en la portería."
+          }
+        }
+      ]
+    },
+    {
       "version": "1.63.0",
       "date": "2026-11-23",
       "items": [
