@@ -2,6 +2,40 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "1.63.2",
+      "date": "2026-12-24",
+      "items": [
+        {
+          "title": {
+            "hu": "Javítva: nyitott ablak mögött a Ctrl+Z már nem töröl eseményt",
+            "en": "Fixed: Ctrl+Z no longer deletes an event behind an open window",
+            "de": "Behoben: Strg+Z löscht hinter einem offenen Fenster kein Ereignis mehr",
+            "es": "Corregido: Ctrl+Z ya no borra una acción detrás de una ventana abierta"
+          },
+          "text": {
+            "hu": "Amíg az eseményszerkesztő, az akcióválasztó vagy más ablak nyitva van a rögzítőben, a Szóköz és a nyilak sem mozdítják a takart videót. Bezárás után minden billentyű a megszokott módon működik.",
+            "en": "While the event editor, the action picker or another window is open in the recorder, Space and the arrow keys no longer move the video behind it either. Once you close it, all keys work as usual.",
+            "de": "Solange in der Erfassung der Ereignis-Editor, die Aktionsauswahl oder ein anderes Fenster offen ist, bewegen auch Leertaste und Pfeiltasten das verdeckte Video nicht mehr. Nach dem Schließen funktionieren alle Tasten wie gewohnt.",
+            "es": "Mientras el editor de acciones, el selector de acciones u otra ventana esté abierta en el registro, la barra espaciadora y las flechas tampoco mueven el vídeo que queda detrás. Al cerrarla, todas las teclas funcionan como siempre."
+          }
+        },
+        {
+          "title": {
+            "hu": "Javítva: a rövidítések is a választott nyelven jelennek meg",
+            "en": "Fixed: abbreviations now appear in your chosen language",
+            "de": "Behoben: Abkürzungen erscheinen jetzt in der gewählten Sprache",
+            "es": "Corregido: las abreviaturas aparecen ahora en el idioma elegido"
+          },
+          "text": {
+            "hu": "Angol, német és spanyol felületen eddig magyar rövidítés maradt a félidőknél, az emberelőny-táblában és az időkérés gombjain.",
+            "en": "Hungarian abbreviations used to remain for the halves, in the power-play table and on the timeout buttons.",
+            "de": "Bisher blieben bei den Halbzeiten, in der Überzahl-Tabelle und auf den Auszeit-Schaltflächen ungarische Abkürzungen stehen.",
+            "es": "Hasta ahora quedaban abreviaturas en húngaro en las partes, en la tabla de superioridad numérica y en los botones de tiempo muerto."
+          }
+        }
+      ]
+    },
+    {
       "version": "1.63.1",
       "date": "2026-12-07",
       "items": [
